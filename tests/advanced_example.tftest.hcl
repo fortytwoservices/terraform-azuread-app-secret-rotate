@@ -18,13 +18,6 @@ run "test_advanced_example_with_overlap_rotation" {
   }
 
   override_resource {
-    target = random_string.kv_name
-    values = {
-      result = "bcdefghijklmnopqrstuvw"
-    }
-  }
-
-  override_resource {
     target = azurerm_key_vault.example
     values = {
       id = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg/providers/Microsoft.KeyVault/vaults/kv"
