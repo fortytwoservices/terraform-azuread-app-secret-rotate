@@ -20,7 +20,7 @@ run "test_advanced_example_with_overlap_rotation" {
   override_resource {
     target = random_string.kv_name
     values = {
-      result = "abcdefghijklmnopqrstuvwx"
+      result = "bcdefghijklmnopqrstuvwx"
     }
   }
 

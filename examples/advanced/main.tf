@@ -34,14 +34,14 @@ resource "azurerm_resource_group" "example" {
 data "azurerm_client_config" "current" {}
 
 resource "random_string" "kv_name" {
-  length  = 24
+  length  = 23
   special = false
   upper   = false
 }
 
 #
 resource "azurerm_key_vault" "example" {
-  name                       = random_string.kv_name.result
+  name                       = "a${random_string.kv_name.result}"
   location                   = azurerm_resource_group.example.location
   resource_group_name        = azurerm_resource_group.example.name
   tenant_id                  = data.azurerm_client_config.current.tenant_id
